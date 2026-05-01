@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iVAS-X | Animated Intelligence Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="hero">
+    <nav class="top-nav">
+      <div class="brand">iVAS-X</div>
+      <a href="#features" class="nav-link">Explore</a>
+    </nav>
+
+    <div class="hero-content">
+      <p class="kicker">Adaptive Visual Automation</p>
+      <h1>Bring your operations to life with <span>iVAS-X</span>.</h1>
+      <p class="subtitle">
+        A dynamic, data-driven tool concept visualized as an intelligent control surface
+        with real-time signals, adaptive motion, and system clarity.
+      </p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="#features">Launch Preview</a>
+        <a class="btn btn-ghost" href="#about">How it works</a>
+      </div>
+    </div>
+
+    <div class="pulse-orb" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section id="features" class="panel-grid">
+      <article class="glass-card reveal">
+        <h2>Live Telemetry</h2>
+        <p>Animated status streams continuously map system health and decision pathways.</p>
+      </article>
+      <article class="glass-card reveal">
+        <h2>Predictive Insight</h2>
+        <p>Trend trajectories forecast movement before bottlenecks emerge.</p>
+      </article>
+      <article class="glass-card reveal">
+        <h2>Action Automation</h2>
+        <p>Flow-based triggers orchestrate tasks with precision and transparency.</p>
+      </article>
+    </section>
+
+    <section id="about" class="timeline reveal">
+      <h2>Signal Flow</h2>
+      <div class="bar-wrap">
+        <div class="bar"></div>
+      </div>
+      <p>
+        iVAS-X interprets incoming events, enriches context, and dispatches next-step
+        actions through a single motion-rich intelligence loop.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
